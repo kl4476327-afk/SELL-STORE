@@ -18,7 +18,7 @@ SELL STORE — ការដំឡើង
 https://api.telegram.org/botBOT_TOKEN/setWebhook?url=WORKER_URL/telegram-webhook
 
 ៤) ផ្ទៀងផ្ទាត់ Username
-គេហទំព័រពិនិត្យតែទម្រង់ Username ហើយផ្ដល់តំណ t.me/username ឱ្យអតិថិជនបើកផ្ទៀងផ្ទាត់។ Telegram មិនអនុញ្ញាតឱ្យ Bot API ទាញឈ្មោះ/រូប Profile របស់ Username ណាមួយដោយសេរីទេ។
+គេហទំព័រពិនិត្យតែទម្រង់ Username ប៉ុណ្ណោះ ហើយផ្ដល់តំណ t.me/username ឱ្យអតិថិជនបើកមើលដោយខ្លួនឯង។ វាមិនទាញឈ្មោះ ឬរូប Profile ពិតពី Telegram API ទេ។ Telegram មិនអនុញ្ញាតឱ្យ Bot API ទាញឈ្មោះ/រូប Profile របស់ Username ណាមួយដោយសេរីទេ។
 
 ៥) ការបញ្ជាក់ការទូទាត់
 Worker ផ្ញើការកម្មង់ទៅ Telegram Admin មានប៊ូតុង “យល់ព្រម” តែមួយ។ សូមពិនិត្យថាបានទទួលប្រាក់ពិតប្រាកដ មុនចុច។ ក្រោយចុច គេហទំព័រអតិថិជននឹងបង្ហាញសញ្ញា ✓ ពណ៌បៃតង។ QR មិនត្រូវបានផ្ទៀងផ្ទាត់ប្រាក់ដោយស្វ័យប្រវត្តិទេ។
